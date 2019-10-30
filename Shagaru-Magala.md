@@ -1,6 +1,5 @@
 # Shagaru Magala
-| Nombre en Japonés | シャガルマガラ
-(Shagaru Magara) |
+| Nombre en Japonés | シャガルマガラ (Shagaru Magara) |
 | -------------- |:-------------:|
 | **Icono**      | ![alt text](https://vignette.wikia.nocookie.net/monsterhunterespanol/images/c/c9/MH4U-Icono_Gore_Magala.png/revision/latest?cb=20160411170013&path-prefix=es##  "Gore Magala 2nd phase")|
 | **Forma normal**  |![alt text](https://vignette.wikia.nocookie.net/monsterhunterespanol/images/1/1d/MH4-Render_Gore_Magala_001.png/revision/latest/scale-to-width-down/450?cb=20160718224759&path-prefix=es "Gore Magala")| 
