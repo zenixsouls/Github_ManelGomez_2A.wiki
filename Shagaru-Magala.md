@@ -1,7 +1,7 @@
 # Shagaru Magala
 | Nombre en Japonés | シャガルマガラ (Shagaru Magara) |
 | -------------- |:-------------:|
-| **Icono**      | ![alt text](https://vignette.wikia.nocookie.net/monsterhunterespanol/images/c/c9/MH4U-Icono_Gore_Magala.png/revision/latest?cb=20160411170013&path-prefix=es##  "Gore Magala 2nd phase")|
+| **Icono**      | ![alt text](https://vignette.wikia.nocookie.net/monsterhunterespanol/images/b/ba/MH4U-Icono_Shagaru_Magala.png/revision/latest?cb=20170528143614&path-prefix=es  "Shagaru Magala icon")|
 | **Forma normal**  |![alt text](https://vignette.wikia.nocookie.net/monsterhunterespanol/images/1/1d/MH4-Render_Gore_Magala_001.png/revision/latest/scale-to-width-down/450?cb=20160718224759&path-prefix=es "Gore Magala")| 
 | **Segunda forma** |![alt text](https://vignette.wikia.nocookie.net/monsterhunterespanol/images/6/6e/MH4-Gore_Magala_CP011.jpg/revision/latest/scale-to-width-down/350?cb=20160411171945&path-prefix=es "Gore Magala 2nd phase") |
 | Especie  | Wyvern Anciano  |
